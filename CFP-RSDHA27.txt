@@ -7,7 +7,7 @@
             Held in conjunction with HPCAsia 2027 
                 
                    Yonsei University, Seoul, Republic of Korea
-                   Friday, February 19, 2027, 9:00 a.m.–12:30 p.m. (KST)
+                   Friday, February 19, 2027, 1:30 p.m.–5:10 p.m. (KST)
                   
             <https://hpss.mines.edu/rsdha-27/>
 ============================================================
@@ -98,7 +98,7 @@ https://easychair.org/conferences/?conf=rsdha2027
 - Submission deadlines: December 7, 2026 AoE
 - Notification of acceptance: December 28, 2026
 - Camera-ready papers: January 18, 2027
-- Workshop: Friday, February 19, 2027, 9:00 a.m.–12:30 p.m. (KST, UTC+9)
+- Workshop: Friday, February 19, 2027, 1:30 p.m.–5:10 p.m. (KST, UTC+9)
 
 --Workshop Organizers-- 
 
